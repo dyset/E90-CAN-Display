@@ -1,0 +1,21 @@
+CompileFlags:
+  CompilationDatabase: .
+  Add:
+    - -Iinclude
+    - -Isrc
+    - -I.pio/libdeps/teensy41/lvgl
+    - -I.pio/libdeps/teensy41/lvgl/src
+    - -DARDUINO=10805
+    - -DTEENSYDUINO=162
+    - -DCORE_TEENSY
+    - -D__IMXRT1062__
+    - -DF_CPU=600000000
+
+---
+If:
+  PathMatch: include/fonts/.*\.c
+CompileFlags:
+  Add:
+    - -std=gnu17
+    - -x
+    - c

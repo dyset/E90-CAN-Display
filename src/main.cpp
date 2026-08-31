@@ -1,18 +1,22 @@
 #include <Arduino.h>
+#include <cstdint>
+#include "core_pins.h"
+#include "lvgl.h"
 
-// put function declarations here:
-int myFunction(int, int);
+#define HOR_RES 320
+#define VER_RES 480
+#define BUF_SIZE (HOR_RES * 40 * 2)
+
+static uint8_t lv_buffer[BUF_SIZE];
+
+static uint32_t my_tick() {
+  return millis();
+}
 
 void setup() {
-  // put your setup code here, to run once:
-  int result = myFunction(2, 3);
+
 }
 
 void loop() {
   // put your main code here, to run repeatedly:
-}
-
-// put function definitions here:
-int myFunction(int x, int y) {
-  return x + y;
 }

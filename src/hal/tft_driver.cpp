@@ -1,4 +1,4 @@
-#include "display.h"
+#include "hal/tft_driver.h"
 
 #include <SPI.h>
 #include <Adafruit_GFX.h>

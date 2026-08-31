@@ -15,12 +15,11 @@ long oldPos;
 
 
 void input_init() {
-	Serial.begin(9600);
 	Serial.println("Input init");
 
-	pinMode(encA, INPUT);
-	pinMode(encB, INPUT); 
-	pinMode(sw, INPUT);	
+	pinMode(encA, INPUT_PULLUP);
+	pinMode(encB, INPUT_PULLUP); 
+	pinMode(sw, INPUT_PULLUP);	
 }
 
 bool button_press() {
